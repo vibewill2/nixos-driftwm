@@ -194,7 +194,7 @@
 # touch_speed = 1.0           # how fast a touchscreen moves the view. With 1.0 the canvas
                               # stays under the finger, 0 is off
 # drift = 0.5                 # how far the view goes on after a flick, up to 1. 0 is off
-# camera_speed = 0.3          # how fast the view flies to its target, above 0 and up to 1,
+ camera_speed = 0.25         # how fast the view flies to its target, above 0 and up to 1,
                               # which jumps there at once
 # auto_navigate_on_close = true  # after a window closes, go to its parent window, or to the
                               # last used one of its cluster or one it overlapped, if that one
@@ -349,11 +349,10 @@
 # # rule doesn't change it.
  default_mode = "minimal"
 
-# border_width = 0               # width of the border, in pixels. 0 is no border, and the
+ border_width = 3                # width of the border, in pixels. 0 is no border, and the
                                  # mode "none" has none either
-# border_color = "#333333"       # border of windows without the focus
-# border_color_focused = "#333333"  # border of the focused window. A color of its own shows
-                                    # where the focus is
+ border_color = "#8a6fc9"        # border of windows without the focus (inativo)
+ border_color_focused = "#81d3e0" # border of the focused window (ativo)
 
 # # How opaque windows without the focus are, from 0.0 to 1.0. The window rule `opacity` and
 # # `driftwm msg opacity` win over it. Fullscreen windows and widgets stay opaque. With an
@@ -375,9 +374,9 @@
                                  # that moves by itself, such as an animated shader or a live
                                  # wallpaper, up to 144. 0 doesn't follow it. A pan or a zoom
                                  # always does
- animation_speed = 0.5          # how fast the animations of windows are, above 0 and up to 1,
+ animation_speed = 0.35         # how fast the animations of windows are, above 0 and up to 1,
                                  # which is at once
- animation_scale = 0.95         # the size from which a window grows when it opens, and to
+ animation_scale = 0.85         # the size from which a window grows when it opens, and to
                                  # which it shrinks when it closes. 1 only fades
 
 [background]
